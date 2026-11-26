@@ -6,7 +6,7 @@ TryHackMe
 
 ## Module
 
-Module 02 - Linux Fundamentals
+Module 3 - Operating Systems Basics
 
 ## Overview
 

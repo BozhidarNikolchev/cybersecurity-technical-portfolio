@@ -6,7 +6,7 @@ TryHackMe
 
 ## Module
 
-Module 02 - Linux Fundamentals
+Module 2 - Computer Fundamentals
 
 ## Overview
 
